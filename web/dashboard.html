@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Dashboard | IT Service Desk</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body onload="loadDashboard()">
+
+<div class="appShell">
+
+    <aside class="sidebar">
+        <h2>IT Desk</h2>
+        <p class="sidebarSub">Service Portal</p>
+        <nav id="navLinks"></nav>
+    </aside>
+
+    <main class="mainContent">
+
+        <div class="topBar">
+            <div>
+                <h1>Dashboard</h1>
+                <p id="welcomeText">Welcome back</p>
+            </div>
+        </div>
+
+        <section class="cardGrid">
+
+            <div class="statCard blueCard">
+                <p>Open Tickets</p>
+                <h2 id="openCount">0</h2>
+                <span>Active requests</span>
+            </div>
+
+            <div class="statCard greenCard">
+                <p>Resolved</p>
+                <h2 id="resolvedCount">0</h2>
+                <span>Recently completed</span>
+            </div>
+
+            <div class="statCard yellowCard roleAdminOnly roleItOnly">
+                <p>Assets Tracked</p>
+                <h2>5</h2>
+                <span>Inventory records</span>
+            </div>
+
+        </section>
+
+        <section class="contentGrid">
+
+            <div class="panel">
+                <h2>Recent Ticket Activity</h2>
+                <div id="recentActivity"></div>
+            </div>
+
+            <div class="panel">
+                <h2 id="focusTitle">Workspace</h2>
+
+                <p id="focusText">
+                    The portal provides a centralized view of support requests, ticket progress,
+                    and inventory records.
+                </p>
+
+                <a class="actionButton" id="mainAction" href="tickets.html">View Tickets</a>
+            </div>
+
+        </section>
+
+    </main>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>IT Service Desk Portal</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="loginBody">
+
+<div class="loginContainer">
+
+    <div class="loginLeft">
+        <h1>IT Service Desk</h1>
+
+        <p>
+            Centralized support and inventory management for internal IT operations.
+        </p>
+
+        <ul>
+            <li>Track support requests</li>
+            <li>Review ticket progress</li>
+            <li>Monitor inventory records</li>
+            <li>Manage service activity</li>
+        </ul>
+    </div>
+
+    <div class="loginRight">
+        <p class="eyebrow">Secure Access</p>
+        <h2>Welcome Back</h2>
+
+        <form onsubmit="login(event)">
+            <input type="text" id="username" placeholder="Username" required>
+            <input type="password" id="password" placeholder="Password" required>
+
+            <select id="role">
+                <option>Employee</option>
+                <option>IT Support</option>
+                <option>System Admin</option>
+            </select>
+
+            <button type="submit">Login</button>
+        </form>
+
+        <p class="loginHint">
+            Sign in to access your service desk workspace.
+        </p>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>New Ticket | IT Service Desk</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body onload="setupPage()">
+
+<div class="appShell">
+
+    <aside class="sidebar">
+        <h2>IT Desk</h2>
+        <p class="sidebarSub">Service Portal</p>
+        <nav id="navLinks"></nav>
+    </aside>
+
+    <main class="mainContent">
+
+        <div class="topBar">
+            <div>
+                <h1>New Ticket</h1>
+                <p>Submit a support request for IT assistance.</p>
+            </div>
+        </div>
+
+        <section class="panel formPanel">
+            <h2>Submit Support Request</h2>
+
+            <form onsubmit="submitNewTicket(event)">
+                <label>Ticket Title</label>
+                <input type="text" id="newTicketTitle" placeholder="Example: Laptop will not connect to Wi-Fi" required>
+
+                <label>Category</label>
+                <select id="newTicketCategory">
+                    <option>Hardware</option>
+                    <option>Software</option>
+                    <option>Network</option>
+                    <option>Access</option>
+                </select>
+
+                <label>Priority</label>
+                <select id="newTicketPriority">
+                    <option>Low</option>
+                    <option>Medium</option>
+                    <option>High</option>
+                </select>
+
+                <label>Description</label>
+                <textarea id="newTicketDescription" placeholder="Describe the issue..." required></textarea>
+
+                <button type="submit">Submit Ticket</button>
+            </form>
+
+            <p id="ticketSubmitMessage" class="successMessage"></p>
+        </section>
+
+    </main>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

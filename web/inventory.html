@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Inventory | IT Service Desk</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body onload="setupPage()">
+
+<div class="appShell">
+
+    <aside class="sidebar">
+        <h2>IT Desk</h2>
+        <p class="sidebarSub">Service Portal</p>
+        <nav id="navLinks"></nav>
+    </aside>
+
+    <main class="mainContent">
+
+        <div class="topBar">
+            <div>
+                <h1>Inventory</h1>
+                <p>Track company equipment, assignment status, and location.</p>
+            </div>
+        </div>
+
+        <section class="inventoryTools">
+            <input 
+                type="text" 
+                id="assetSearch" 
+                placeholder="Search by asset tag, user, department, or device..."
+                onkeyup="filterAssets()">
+
+            <select id="assetStatusFilter" onchange="filterAssets()">
+                <option value="All">All Statuses</option>
+                <option value="Deployed">Deployed</option>
+                <option value="In Stock">In Stock</option>
+                <option value="In Repair">In Repair</option>
+                <option value="Retired">Retired</option>
+            </select>
+        </section>
+
+        <section class="panel">
+
+            <h2>Asset Inventory</h2>
+
+            <table class="dataTable" id="assetTable">
+                <thead>
+                    <tr>
+                        <th>Asset Tag</th>
+                        <th>Category</th>
+                        <th>Manufacturer</th>
+                        <th>Model</th>
+                        <th>Status</th>
+                        <th>Assigned To</th>
+                        <th>Department</th>
+                        <th>Location</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td>IT-001</td>
+                        <td>Laptop</td>
+                        <td>Apple</td>
+                        <td>MacBook Pro M3</td>
+                        <td><span class="badge deployed">Deployed</span></td>
+                        <td>Jane Doe</td>
+                        <td>Engineering</td>
+                        <td>HQ - Floor 2</td>
+                    </tr>
+
+                    <tr>
+                        <td>IT-002</td>
+                        <td>Laptop</td>
+                        <td>Dell</td>
+                        <td>XPS 15</td>
+                        <td><span class="badge stock">In Stock</span></td>
+                        <td>N/A</td>
+                        <td>N/A</td>
+                        <td>IT Storage</td>
+                    </tr>
+
+                    <tr>
+                        <td>IT-003</td>
+                        <td>Monitor</td>
+                        <td>LG</td>
+                        <td>27 inch 4K OLED</td>
+                        <td><span class="badge deployed">Deployed</span></td>
+                        <td>John Smith</td>
+                        <td>Marketing</td>
+                        <td>Remote</td>
+                    </tr>
+
+                    <tr>
+                        <td>IT-004</td>
+                        <td>Server</td>
+                        <td>HP</td>
+                        <td>ProLiant DL380</td>
+                        <td><span class="badge repair">In Repair</span></td>
+                        <td>N/A</td>
+                        <td>IT Infrastructure</td>
+                        <td>Server Room</td>
+                    </tr>
+
+                    <tr>
+                        <td>IT-005</td>
+                        <td>Tablet</td>
+                        <td>Apple</td>
+                        <td>iPad Air</td>
+                        <td><span class="badge retired">Retired</span></td>
+                        <td>N/A</td>
+                        <td>Sales</td>
+                        <td>Recycled</td>
+                    </tr>
+                </tbody>
+            </table>
+
+        </section>
+
+    </main>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
